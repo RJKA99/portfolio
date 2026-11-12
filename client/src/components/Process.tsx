@@ -25,7 +25,7 @@ const steps = [
   {
     num: '05',
     title: 'Test it before it ships',
-    body: 'I use Claude Code to write test coverage and catch edge cases before anything goes live — not just to generate code faster. The bar is software that works correctly the first time, not something I patch after someone hits a bug.',
+    body: 'I use Claude Code to catch edge cases before anything goes live — not just to generate code faster. Where I have tests and CI, they are real: pharmacy-finder, the honk-app-v2 audit tests and my eval harnesses. The bar is software that works correctly the first time, not something I patch after someone hits a bug.',
   },
 ]
 
