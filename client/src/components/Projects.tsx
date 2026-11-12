@@ -8,12 +8,12 @@ const projects = [
     subtitle: 'Full-stack · Sole developer · Production',
     year: '2025',
     description:
-      "Honk Industries' ERP and field-maintenance app, which I built and run on my own. One small company uses it. TypeScript/Node.js and React on MongoDB Atlas; backend and frontend run as Docker images on AWS App Runner. In 2026 Honk's crew used it at a Stora Enso mill maintenance shutdown. I also built a resource map into it: worksites and their assigned cars and field workers on a map of Finland, with new worksites created by clicking the map.",
+      "Honk Industries' ERP and field-maintenance app, which I built and run on my own. One small company uses it. TypeScript/Node.js and React on MongoDB Atlas; backend and frontend run as Docker images on AWS App Runner. In 2026 Honk Industries' crew used it at a Stora Enso mill maintenance shutdown. I also built a resource map into it: worksites and their assigned cars and field workers on a map of Finland, with new worksites created by clicking the map.",
     tags: ['React', 'TypeScript', 'Node.js', 'MongoDB', 'AWS', 'Docker'],
     highlight: 'Security audit: 13 findings fixed, 4 more found by a runtime test, 2 more by a route-walking cross-tenant test I added',
     link: null,
     note: 'Private deployment — built for a single company\'s internal use, happy to walk through it',
-    why: "My bachelor's thesis was about this system. Honk was a growing company where the know-how of running maintenance projects sat with a few key people and was poorly documented. I built one place for projects, tasks, photos and comments, so that what field workers know gets written down and shared instead of staying in people's heads.",
+    why: "My bachelor's thesis was about this system. Honk Industries was a growing company where the know-how of running maintenance projects sat with a few key people and was poorly documented. I built one place for projects, tasks, photos and comments, so that what field workers know gets written down and shared instead of staying in people's heads. I evaluated it during a month-long maintenance shutdown with 10–15 users, followed by an anonymous user survey.",
   },
   {
     number: '02',
