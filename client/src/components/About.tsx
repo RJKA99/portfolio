@@ -3,7 +3,7 @@ import { useInView } from 'framer-motion'
 import { useRef } from 'react'
 
 const tags = [
-  'M.Sc. Student · Software Engineering',
+  'M.Sc. Student · Software Product Management and Business',
   'LUT University',
   'Claude Code',
   'Independent builder',

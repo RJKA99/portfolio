@@ -111,7 +111,7 @@ export default function Hero() {
             transition: 'color 0.4s ease',
           }}
         >
-          I build full-stack products end-to-end — architecture, backend, UI, deploy — with AI as a core part of how I ship. M.Sc. Student in Software Engineering at LUT University.
+          I build full-stack products end-to-end — architecture, backend, UI, deploy — with AI as a core part of how I ship. M.Sc. Student in Software Product Management and Business at LUT University.
         </motion.p>
 
         <motion.div
