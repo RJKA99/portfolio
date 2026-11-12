@@ -8,30 +8,30 @@ const projects = [
     subtitle: 'Full-stack · Sole developer · Production',
     year: '2025',
     description:
-      "A comprehensive, cloud-native ERP / industrial operations and maintenance management system built entirely from scratch. I owned every layer: TypeScript/Node.js backend with REST APIs, a React + Tailwind UI optimized for remote management workflows, Docker containerization, and AWS deployment via Git-driven CI/CD.",
-    tags: ['React', 'TypeScript', 'Node.js', 'MongoDB', 'AWS', 'Docker', 'CI/CD'],
-    highlight: 'Sole developer — end-to-end ownership from architecture to production deployment',
+      "Honk Industries' ERP and field-maintenance app, which I built and run on my own. One small company uses it. TypeScript/Node.js and React on MongoDB Atlas, deployed on AWS (App Runner, S3). In 2026 Honk's crew used it at a Stora Enso mill maintenance shutdown. I also built a resource map into it: worksites and their assigned cars and field workers on a map of Finland, with new worksites created by clicking the map (built, not in production yet).",
+    tags: ['React', 'TypeScript', 'Node.js', 'MongoDB', 'AWS'],
+    highlight: 'Security audit: 13 findings fixed, 4 more found by a runtime test, 2 more by a route-walking cross-tenant test I added',
     link: null,
     note: 'Private deployment — built for a single company\'s internal use, happy to walk through it',
-    why: "Honk Industries needed to replace a patchwork of spreadsheets and phone calls with one system their field technicians could actually use. Built as part of my bachelor's thesis — it's still running their maintenance operations today.",
+    why: "My bachelor's thesis was about the ERP system I built for Honk Industries.",
   },
   {
     number: '02',
-    title: 'Pharmacy Finder',
-    subtitle: 'Full-stack · Web + iOS · Production',
+    title: 'Azure Doc Assistant',
+    subtitle: 'RAG · Azure · Infrastructure as Code',
     year: '2026',
     description:
-      "Finds the nearest pharmacies to any point in Finland and gives walking directions, backed by a bundled dataset of ~900 pharmacies extracted from Overture Maps. The browser never talks to the routing providers directly — everything is proxied server-side with rate limiting and a strict CSP, and address lookup/directions fall back from OpenRouteService to GraphHopper if the primary provider fails. Architecture and security decisions are written up as ADRs. The same API backs a native SwiftUI iOS app.",
-    tags: ['React', 'TypeScript', 'Node.js', 'Overture Maps', 'Swift', 'Vercel'],
-    highlight: 'Server-side proxying, provider fallback, and documented ADRs — not just a happy-path demo',
-    link: 'https://pharmacy-finder.robinkarlsson.fi',
-    repoUrl: 'https://github.com/RJKA99/pharmacy-finder-web',
-    why: "Built to clear a CTF-style technical gate in a job application: prove I could ship a real, production-grade app end-to-end, not just talk about it. It happened to overlap with a university course assignment too, so the same work ended up serving two purposes at once.",
+      "A document Q&A service built hands-on to prove Azure and Terraform skills: ask a question via curl, or through Claude Desktop as an MCP client, and it gets embedded locally with transformers.js, matched against documents indexed in Azure AI Search, and answered through the Claude API with sources. I built the ingestion pipeline myself, parsing, chunking, embedding, and indexing PDF and Markdown documents. The whole infrastructure (Container Apps, Key Vault, Log Analytics, AI Search, Blob Storage) is provisioned through Terraform, with secrets pulled from Key Vault at runtime. It reuses NextUp's MCP interface, so the same client can query both tasks and documents.",
+    tags: ['Azure', 'Terraform', 'RAG', 'Node.js', 'TypeScript', 'MCP', 'Azure AI Search'],
+    highlight: 'Full RAG pipeline on Azure, provisioned end to end with Terraform',
+    link: null,
+    repoUrl: 'https://github.com/RJKA99/azure-doc-assistant',
+    why: "Built while writing my bachelor's thesis, when I wanted an efficient way to search across multiple sources instead of digging through documents by hand — and used it as an excuse to properly learn Azure at the same time.",
   },
   {
     number: '03',
     title: 'NextUp',
-    subtitle: 'Full-stack · AI agent integration · Production',
+    subtitle: 'Full-stack · AI agent integration · Live · demo login',
     year: '2026',
     description:
       "A task manager that doesn't just list what's due — it ranks tasks by urgency and relevance and surfaces a single 'do this next' recommendation. AI agents (Claude Desktop, Claude Code, or any MCP client) create, schedule, and update tasks on a user's behalf through an embedded MCP server authenticated with per-user API keys, then get rated on how accurate their time and relevance estimates were.",
@@ -42,8 +42,33 @@ const projects = [
   },
   {
     number: '04',
+    title: 'Pharmacy Finder',
+    subtitle: 'Full-stack · Web · Live',
+    year: '2026',
+    description:
+      "Finds the nearest pharmacies to any point in Finland and gives walking directions, backed by a bundled dataset of ~900 pharmacies extracted from Overture Maps. The browser never talks to the routing providers directly — everything is proxied server-side with rate limiting and a strict CSP, and address lookup/directions fall back from OpenRouteService to GraphHopper if the primary provider fails. Architecture and security decisions are written up as ADRs.",
+    tags: ['React', 'TypeScript', 'Node.js', 'Overture Maps', 'Vercel'],
+    highlight: 'Server-side proxying, provider fallback, and documented ADRs — not just a happy-path demo',
+    link: 'https://pharmacy-finder.robinkarlsson.fi',
+    repoUrl: 'https://github.com/RJKA99/pharmacy-finder-web',
+    why: "Built to clear a CTF-style technical gate in a job application: prove I could ship a real, production-grade app end-to-end, not just talk about it. It happened to overlap with a university course assignment too, so the same work ended up serving two purposes at once.",
+  },
+  {
+    number: '05',
+    title: 'Contact-form triage (n8n)',
+    subtitle: 'Automation · AI · Freelance test task',
+    year: '2026',
+    description:
+      "An n8n automation for a company's contact form, built as a freelance test task. Claude separated quote requests from customer questions and spam and summarised each message in one sentence, and the business owner got the important ones by email. A separate risk check sent manipulation attempts (prompt injection) to a human with a warning. I tested it with over 400 messages; the testing showed a keyword list was not enough, so I replaced it with the risk check.",
+    tags: ['n8n', 'Claude API', 'prompt-injection check'],
+    highlight: 'Tested with over 400 messages — a keyword list was not enough, so I replaced it with a risk check',
+    link: null,
+    note: 'Freelance test task — private, happy to walk through it',
+  },
+  {
+    number: '06',
     title: 'Fitness Tracker',
-    subtitle: 'Full-stack · AI features · Production',
+    subtitle: 'Full-stack · AI features · Live · open registration',
     year: '2026',
     description:
       "A personal workout and food-tracking app built around genuinely useful AI features rather than a chatbot bolted on the side: voice-based food logging, photo-based calorie estimation, native barcode detection for packaged food, and an AI progress analysis that reads your logged history and explains what's actually changing. Streaks and PR callouts give positive reinforcement on data that was already being collected.",
@@ -51,39 +76,6 @@ const projects = [
     highlight: 'AI features that read real usage data — voice logging, photo calorie estimation, barcode scanning',
     link: 'https://fitness-tracker-roan-theta-21.vercel.app',
     why: "I wanted a workout and food-tracking app that actually fit how I train and eat, but nothing on the market felt right — so I built and customized my own instead of compromising. It also puts AI to work on data that's already there: reading my logged history directly instead of me retyping everything into a separate chatbot.",
-  },
-  {
-    number: '05',
-    title: 'Azure Doc Assistant',
-    subtitle: 'RAG · Azure · Infrastructure as Code',
-    year: '2026',
-    description:
-      "A document Q&A service built hands-on to prove Azure and Terraform skills: ask a question via curl, or through Claude Desktop as an MCP client, and it gets embedded locally with transformers.js, matched against documents indexed in Azure AI Search, and answered through the Claude API with sources. I built the ingestion pipeline myself, parsing, chunking, embedding, and indexing PDF and Markdown documents. The whole infrastructure (Container Apps, Key Vault, Log Analytics, AI Search, Blob Storage) is provisioned through Terraform, with secrets pulled from Key Vault at runtime. It reuses NextUp's MCP interface, so the same client can query both tasks and documents.",
-    tags: ['Azure', 'Terraform', 'RAG', 'Node.js', 'TypeScript', 'MCP', 'Azure AI Search'],
-    highlight: 'Full RAG pipeline on Azure, provisioned end to end with Terraform',
-    link: null,
-    repoUrl: 'https://github.com/RJKA99/azure-doc-assistant',
-    demo: {
-      note: 'Demo — sample query against an example document set',
-      query: "What's the process for requesting a new laptop?",
-      answer:
-        "Submit a ticket via the IT portal with your manager's approval attached. Standard laptops ship within 5 business days; specialized hardware requires a 2-week lead time for procurement approval.",
-      sources: ['IT_Onboarding_Guide.pdf, p.4', 'Hardware_Request_Policy.md'],
-    },
-    why: "Built while writing my bachelor's thesis, when I wanted an efficient way to search across multiple sources instead of digging through documents by hand — and used it as an excuse to properly learn Azure at the same time.",
-  },
-  {
-    number: '06',
-    title: 'n8n Job Monitor',
-    subtitle: 'Automation · AI agent · Human-in-the-loop',
-    year: '2026',
-    description:
-      "An automation that scans job boards for new postings, classifies each one with a Claude agent against my own fit criteria, and sends the best matches to a Telegram bot for one-tap approve/reject before anything is added to my application tracker. No web UI — it's built entirely on n8n workflows and an LLM classifier, running on a schedule so I don't have to manually re-check listings every day.",
-    tags: ['n8n', 'Claude Agent', 'Telegram Bot API', 'Automation'],
-    highlight: 'An AI agent that pre-screens job postings and asks for a thumbs up before it acts',
-    link: null,
-    note: 'Private automation — runs against my own job search, happy to walk through it',
-    why: "Manually re-checking job boards every day during my own search was eating hours — built this so the monitoring happens automatically and I only spend time on postings worth a look.",
   },
 ]
 
@@ -93,7 +85,6 @@ function ProjectCard({ project: p, index, inView }: {
   inView: boolean
 }) {
   const [hovered, setHovered] = useState(false)
-  const [showDemo, setShowDemo] = useState(false)
   const [showWhy, setShowWhy] = useState(false)
 
   return (
@@ -173,30 +164,6 @@ function ProjectCard({ project: p, index, inView }: {
               </a>
             ) : null}
 
-            {p.demo ? (
-              <button
-                onClick={() => setShowDemo(v => !v)}
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '0.35rem',
-                  fontSize: '0.8rem',
-                  fontWeight: 500,
-                  color: 'var(--accent)',
-                  background: 'none',
-                  border: 'none',
-                  padding: 0,
-                  cursor: 'pointer',
-                  fontFamily: 'inherit',
-                  transition: 'opacity 0.2s ease',
-                }}
-                onMouseEnter={e => (e.currentTarget.style.opacity = '0.7')}
-                onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
-              >
-                {showDemo ? 'Hide demo ↑' : 'See demo ↓'}
-              </button>
-            ) : null}
-
             {p.why ? (
               <button
                 onClick={() => setShowWhy(v => !v)}
@@ -240,7 +207,7 @@ function ProjectCard({ project: p, index, inView }: {
               </a>
             ) : null}
 
-            {!p.link && !p.demo && p.note ? (
+            {!p.link && p.note ? (
               <p style={{
                 fontSize: '0.8rem',
                 fontStyle: 'italic',
@@ -283,64 +250,6 @@ function ProjectCard({ project: p, index, inView }: {
                   <p style={{ fontSize: '0.875rem', color: 'var(--text)', lineHeight: 1.6, transition: 'color 0.4s ease' }}>
                     {p.why}
                   </p>
-                </div>
-              </motion.div>
-            )}
-          </AnimatePresence>
-
-          <AnimatePresence>
-            {showDemo && p.demo && (
-              <motion.div
-                initial={{ height: 0, opacity: 0 }}
-                animate={{ height: 'auto', opacity: 1 }}
-                exit={{ height: 0, opacity: 0 }}
-                transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-                style={{ overflow: 'hidden', maxWidth: '560px' }}
-              >
-                <div style={{
-                  marginTop: '1.25rem',
-                  padding: '1.25rem',
-                  border: '1px solid var(--border)',
-                  borderRadius: '12px',
-                  background: 'var(--bg2)',
-                  transition: 'background 0.4s ease, border-color 0.4s ease',
-                }}>
-                  <p style={{
-                    fontSize: '0.7rem',
-                    fontWeight: 600,
-                    letterSpacing: '0.06em',
-                    textTransform: 'uppercase',
-                    color: 'var(--text2)',
-                    marginBottom: '1rem',
-                    transition: 'color 0.4s ease',
-                  }}>
-                    {p.demo.note}
-                  </p>
-
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.875rem' }}>
-                    <div>
-                      <span style={{ fontSize: '0.7rem', fontFamily: 'monospace', color: 'var(--accent)', fontWeight: 700, transition: 'color 0.4s ease' }}>Q</span>
-                      <p style={{ fontSize: '0.875rem', color: 'var(--text)', lineHeight: 1.55, marginTop: '0.25rem', transition: 'color 0.4s ease' }}>
-                        {p.demo.query}
-                      </p>
-                    </div>
-                    <div>
-                      <span style={{ fontSize: '0.7rem', fontFamily: 'monospace', color: 'var(--accent)', fontWeight: 700, transition: 'color 0.4s ease' }}>A</span>
-                      <p style={{ fontSize: '0.875rem', color: 'var(--text)', lineHeight: 1.55, marginTop: '0.25rem', transition: 'color 0.4s ease' }}>
-                        {p.demo.answer}
-                      </p>
-                    </div>
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem', paddingTop: '0.375rem', borderTop: '1px solid var(--border)', transition: 'border-color 0.4s ease' }}>
-                      <span style={{ fontSize: '0.7rem', fontWeight: 600, letterSpacing: '0.04em', textTransform: 'uppercase', color: 'var(--text2)', transition: 'color 0.4s ease' }}>
-                        Sources
-                      </span>
-                      {p.demo.sources.map((s) => (
-                        <span key={s} style={{ fontSize: '0.75rem', fontFamily: 'monospace', color: 'var(--text2)', transition: 'color 0.4s ease' }}>
-                          {s}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
                 </div>
               </motion.div>
             )}
