@@ -1,22 +1,26 @@
 # Robin Karlsson
 
-> AI-native full-stack engineer based in Helsinki, Finland. I build products end-to-end — architecture, backend, UI, and deploy — with AI as a core part of my workflow. M.Sc. student in Software Product Management and Business at LUT University.
+> Full-stack engineer in Helsinki, Finland. I build products end to end, from the database to the button, and use AI (mostly Claude Code) every day. Master's student in Software Product Management and Business at LUT University. I also build fixed-price tools for small and medium-sized companies.
 
 ## Site
 
-- [Portfolio](https://robinkarlsson.fi/): about, selected work, stack, how I work, and contact
-- [CV (PDF)](https://robinkarlsson.fi/Robin_Karlsson_CV.pdf)
+- [Portfolio (English)](https://robinkarlsson.fi/): selected work, about, how I work, tools, contact
+- [Portfolio (Finnish)](https://robinkarlsson.fi/fi/)
+- [For companies (English)](https://robinkarlsson.fi/for-companies/): fixed-price tools for routine work, how a project goes, what I don't do
+- [Yrityksille (Finnish)](https://robinkarlsson.fi/fi/yrityksille/)
+- [CV (PDF, English)](https://robinkarlsson.fi/Robin_Karlsson_CV.pdf)
 
 ## Selected work
 
-- Industrial Service Portal: Honk Industries' ERP and field-maintenance app, built and run by me as the sole developer (React, TypeScript, Node.js, MongoDB, AWS, Docker)
-- [Azure Doc Assistant](https://github.com/RJKA99/azure-doc-assistant): RAG document Q&A on Azure, provisioned end to end with Terraform
-- [NextUp](https://nextup.robinkarlsson.fi): task manager where AI agents schedule tasks through an MCP server and get scored on their estimates
-- [Pharmacy Finder](https://pharmacy-finder.robinkarlsson.fi): nearest pharmacies in Finland with walking directions, server-side proxying and provider fallback
-- Contact-form triage (n8n): n8n and Claude automation that sorts contact-form messages, with a prompt-injection risk check
-- [Fitness Tracker](https://fitness-tracker-roan-theta-21.vercel.app): workout and food tracking with voice logging, photo calorie estimation and barcode scanning
+- Industrial service portal: Honk Industries' ERP and field-maintenance app, built and run by me as the sole developer (React, TypeScript, Node.js, MongoDB Atlas, Docker on AWS App Runner). Evaluated in my bachelor's thesis during a month-long shutdown with 10-15 users; security audit with cross-tenant route tests.
+- Contact-form triage: n8n and Claude automation that sorts contact-form messages, tested with over 400 messages, with a separate risk check for manipulation attempts.
+- [NextUp](https://nextup.robinkarlsson.fi): task manager where AI agents create and schedule tasks through an MCP server and get rated on their estimates.
+- [Pharmacy Finder](https://pharmacy-finder.robinkarlsson.fi): the nearest of about 850 Finnish pharmacies, whether they are open, and walking, cycling or driving directions. [Source](https://github.com/RJKA99/pharmacy-finder-web)
+- [Azure Doc Assistant](https://github.com/RJKA99/azure-doc-assistant): RAG document Q&A on Azure, provisioned end to end with Terraform.
+- [Fitness Tracker](https://fitness.robinkarlsson.fi): workout and food tracking with voice logging, photo calorie estimates and barcode scanning.
 
 ## Contact
 
+- Email: robin@robinkarlsson.fi
 - [LinkedIn](https://www.linkedin.com/in/rj-karlsson/)
 - [GitHub](https://github.com/RJKA99)

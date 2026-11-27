@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <title>Robin Karlsson – ohjelmia toistuvaan käsityöhön</title>
+  <meta name="description" content="Robin Karlsson on helsinkiläinen ohjelmistokehittäjä, joka rakentaa yrityksille yhden työkalun kerrallaan esimerkiksi tuntien kirjaukseen ja tarjouspyyntöjen lajitteluun." />
+  <link rel="canonical" href="https://robinkarlsson.fi/fi/yrityksille/" />
+  <link rel="alternate" hreflang="en" href="https://robinkarlsson.fi/for-companies/" />
+  <link rel="alternate" hreflang="fi" href="https://robinkarlsson.fi/fi/yrityksille/" />
+  <link rel="alternate" hreflang="x-default" href="https://robinkarlsson.fi/for-companies/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Robin Karlsson" />
+  <meta property="og:locale" content="fi_FI" />
+  <meta property="og:url" content="https://robinkarlsson.fi/fi/yrityksille/" />
+  <meta property="og:title" content="Robin Karlsson – ohjelmia toistuvaan käsityöhön" />
+  <meta property="og:description" content="Robin Karlsson on helsinkiläinen ohjelmistokehittäjä, joka rakentaa yrityksille yhden työkalun kerrallaan esimerkiksi tuntien kirjaukseen ja tarjouspyyntöjen lajitteluun." />
+  <meta property="og:image" content="https://robinkarlsson.fi/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Robin Karlsson – ohjelmia toistuvaan käsityöhön" />
+  <meta name="twitter:description" content="Robin Karlsson on helsinkiläinen ohjelmistokehittäjä, joka rakentaa yrityksille yhden työkalun kerrallaan esimerkiksi tuntien kirjaukseen ja tarjouspyyntöjen lajitteluun." />
+  <meta name="twitter:image" content="https://robinkarlsson.fi/og.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://robinkarlsson.fi/#person","name":"Robin Karlsson","jobTitle":"Full-stack engineer","url":"https://robinkarlsson.fi/","email":"mailto:robin@robinkarlsson.fi","address":{"@type":"PostalAddress","addressLocality":"Helsinki","addressCountry":"FI"},"alumniOf":{"@type":"CollegeOrUniversity","name":"LUT University"},"knowsLanguage":["fi","en"],"sameAs":["https://www.linkedin.com/in/rj-karlsson/","https://github.com/RJKA99"]},{"@type":"WebPage","@id":"https://robinkarlsson.fi/fi/yrityksille/#webpage","url":"https://robinkarlsson.fi/fi/yrityksille/","name":"Robin Karlsson – ohjelmia toistuvaan käsityöhön","inLanguage":"fi","about":{"@id":"https://robinkarlsson.fi/#person"},"isPartOf":{"@id":"https://robinkarlsson.fi/#website"}},{"@type":"ProfessionalService","@id":"https://robinkarlsson.fi/fi/yrityksille/#service","name":"Robin Karlsson","url":"https://robinkarlsson.fi/fi/yrityksille/","provider":{"@id":"https://robinkarlsson.fi/#person"},"areaServed":"FI","availableLanguage":["fi","en"],"email":"robin@robinkarlsson.fi","telephone":"+358451125748"}]}</script>
+  <script type="module" src="/src/yrityksille.js"></script>
+</head>
+<body>
+  <a class="skip" href="#sisalto">Siirry sisältöön</a>
+
+  <header class="top">
+    <a class="brand" href="/fi/">Robin Karlsson</a>
+    <nav aria-label="Sivut">
+      <a href="/fi/">Portfolio</a>
+      <a href="#yhteys">Ota yhteyttä</a>
+      <span class="lang" role="group" aria-label="Kieli"><a href="/for-companies/" lang="en" hreflang="en">EN</a><span aria-hidden="true">/</span><span aria-current="page" lang="fi">FI</span></span>
+    </nav>
+  </header>
+
+  <section class="hero" aria-labelledby="otsikko">
+    <div class="hero-text">
+      <h1 id="otsikko">Teen ohjelmia rutiineihin, joihin teillä menee liikaa aikaa.</h1>
+      <p class="lead">
+        Olen Robin, helsinkiläinen ohjelmistokehittäjä. Rakennan yrityksille yhden työkalun kerrallaan
+        kiinteällä hinnalla, esimerkiksi tuntien kirjaukseen tai tarjouspyyntöjen lajitteluun.
+      </p>
+      <a class="btn" href="#yhteys">Ota yhteyttä</a>
+    </div>
+
+    <div class="demo" aria-labelledby="demo-title">
+      <div class="demo-head">
+        <h2 id="demo-title">Kokeile: näin lomakeohjelma lajittelee viestit</h2>
+        <p>Valitse viesti. Viestit ovat keksittyjä, mutta tilinumerotapaus on oikeasta testistä.</p>
+      </div>
+      <div class="demo-body">
+        <div class="inbox" role="radiogroup" aria-label="Esimerkkiviestit">
+          <button class="msg" role="radio" aria-checked="true" data-i="0">
+            <span class="from">Mikko Laine, Kiinteistö Oy Kuusikko</span>
+            <span class="subj">Tarjouspyyntö: ilmanvaihdon vuosihuolto</span>
+          </button>
+          <button class="msg" role="radio" aria-checked="false" data-i="1">
+            <span class="from">Sanna</span>
+            <span class="subj">Onko teillä viikonloppupäivystystä?</span>
+          </button>
+          <button class="msg" role="radio" aria-checked="false" data-i="2">
+            <span class="from">Talousosasto</span>
+            <span class="subj">Päivitetyt maksutiedot</span>
+          </button>
+        </div>
+        <div class="reading" aria-live="polite">
+          <p class="body" id="msg-body"></p>
+          <dl class="result" id="result"></dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="sisalto">
+    <section class="row" aria-labelledby="minusta">
+      <h2 id="minusta">Vähän minusta</h2>
+      <div class="text">
+        <p>
+          Valmistuin tekniikan kandidaatiksi LUT-yliopistosta, ja nyt teen maisteriopintoja ohjelmistotuotteista ja
+          liiketoiminnasta. Ennen koodaamista tein myyntiä. Siellä opin, että hyvä ratkaisu alkaa kysymyksestä, mihin
+          aika oikeasti menee.
+        </p>
+        <p>
+          Viime vuodet olen rakentanut kenttähuollon järjestelmää Honk Industriesille. Olen myös ollut itse
+          huoltoporukassa tehtaiden seisokeissa kolmena vuonna, joten olen nähnyt, miten ohjelmaa käytetään kiireessä
+          keskellä tehdasta.
+        </p>
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="tehty">
+      <h2 id="tehty">Mitä olen tehnyt</h2>
+      <div class="text">
+        <article class="case">
+          <h3>Kenttähuollon järjestelmä, Honk Industries</h3>
+          <p>
+            Kunnossapidon tieto oli muutaman ihmisen päässä ja papereilla. Rakensin yksin järjestelmän, johon työmaat,
+            tunnit ja huoltotieto kirjataan puhelimella, ja ylläpidän sitä edelleen yrityksen työntekijänä.
+            Kandidaatintyössäni testasin sitä kuukauden huoltoseisokissa 10–15 käyttäjän kanssa.
+          </p>
+        </article>
+        <article class="case">
+          <h3>Yhteydenottolomakkeen lajittelu (koetehtävä)</h3>
+          <p>
+            Ohjelma lukee lomakkeen viestit, erottaa tarjouspyynnöt kysymyksistä ja roskapostista ja lähettää tärkeät
+            eteenpäin yhden lauseen tiivistelmänä. Testasin sitä yli 400 viestillä. Yksi niistä oli väärennetty pyyntö
+            vaihtaa tilinumero, ja pelkkä luokittelu päästi sen läpi. Siksi lisäsin erillisen riskiarvion, joka ohjaa
+            tällaiset viestit ihmisen katsottaviksi.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="miten">
+      <h2 id="miten">Miten teen töitä</h2>
+      <div class="text">
+        <p>
+          Käytän tekoälyä joka päivä, koodaamisessa Claude Codea. Se hoitaa rutiinikoodin nopeasti, joten aikaa jää
+          vaikeampaan: selvittää, mitä teidän pitää saada aikaan, ja testata, että ohjelma toimii myös silloin, kun
+          jokin menee pieleen.
+        </p>
+        <p>
+          Iltaisin teen omia projekteja, esimerkiksi <a href="https://pharmacy-finder.robinkarlsson.fi">Apteekkihaun</a>
+          (noin 850 apteekkia kartalla aukioloaikoineen) ja <a href="https://nextup.robinkarlsson.fi">NextUpin</a>
+          (tehtävälista, jota tekoälyagentit voivat täyttää).
+        </p>
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="eteneminen">
+      <h2 id="eteneminen">Näin edetään</h2>
+      <div class="text">
+        <ol class="steps">
+          <li><strong>Ensimmäinen keskustelu, 30 min, maksuton.</strong> Kerrotte, miten asia hoidetaan nyt ja paljonko siihen menee aikaa.</li>
+          <li><strong>Kirjallinen tarjous kahdessa arkipäivässä.</strong> Yksi sivu: mitä syntyy, milloin ja milloin työ on valmis.</li>
+          <li><strong>Toteutus.</strong> Saatte ensimmäisen version kokeiltavaksi sovittuna päivänä.</li>
+          <li><strong>Hyväksyntä ja luovutus.</strong> Ratkaisu ja sen tunnukset jäävät teille.</li>
+        </ol>
+        <h3>Mitä en tee</h3>
+        <ul class="nots">
+          <li>En uusi koko toiminnanohjausjärjestelmää kerralla. Otetaan se osa, joka vie eniten aikaa.</li>
+          <li>En tee kone- tai laiteautomaatiota, kuten logiikoita tai robotteja.</li>
+          <li>En rakenna ratkaisua, jossa tekoäly päättää rahasta tai ihmistä koskevasta asiasta ilman ihmisen hyväksyntää.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="yhteys" aria-labelledby="yhteys-otsikko">
+    <h2 id="yhteys-otsikko">Kerro, mikä teillä vie aikaa.</h2>
+    <dl class="contact-list">
+      <div><dt>Puhelin</dt><dd><a href="tel:+358451125748">045 112 5748</a></dd></div>
+      <div><dt>Sähköposti</dt><dd><a href="mailto:robin@robinkarlsson.fi">robin@robinkarlsson.fi</a></dd></div>
+      <div><dt>Muualla</dt><dd><a href="https://www.linkedin.com/in/rj-karlsson/">LinkedIn</a>, <a href="https://github.com/RJKA99">GitHub</a></dd></div>
+    </dl>
+    <p class="contact-more">Asioin suomeksi tai englanniksi. Käyn asiakkaiden luona pääkaupunkiseudulla ja Etelä-Karjalassa.</p>
+    <p class="fine">© 2026 Robin Karlsson</p>
+  </footer>
+</body>
+</html>

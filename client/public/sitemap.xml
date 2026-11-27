@@ -1,7 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://robinkarlsson.fi/</loc>
     <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robinkarlsson.fi/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://robinkarlsson.fi/fi/" />
+  </url>
+  <url>
+    <loc>https://robinkarlsson.fi/fi/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robinkarlsson.fi/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://robinkarlsson.fi/fi/" />
+  </url>
+  <url>
+    <loc>https://robinkarlsson.fi/for-companies/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robinkarlsson.fi/for-companies/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://robinkarlsson.fi/fi/yrityksille/" />
+  </url>
+  <url>
+    <loc>https://robinkarlsson.fi/fi/yrityksille/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robinkarlsson.fi/for-companies/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://robinkarlsson.fi/fi/yrityksille/" />
   </url>
 </urlset>
