@@ -1,14 +1,37 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Robin Karlsson — AI-Native Full-Stack Engineer</title>
     <meta name="description" content="AI-native full-stack engineer based in Helsinki. I build products end-to-end — architecture, backend, UI, and deploy — with AI as a core part of my workflow." />
+    <link rel="canonical" href="https://robinkarlsson.fi/" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Robin Karlsson" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://robinkarlsson.fi/" />
+    <meta property="og:title" content="Robin Karlsson — AI-Native Full-Stack Engineer" />
+    <meta property="og:description" content="AI-native full-stack engineer based in Helsinki. I build products end-to-end — architecture, backend, UI, and deploy — with AI as a core part of my workflow." />
+    <meta property="og:image" content="https://robinkarlsson.fi/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Robin Karlsson — AI-Native Full-Stack Engineer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Robin Karlsson — AI-Native Full-Stack Engineer" />
+    <meta name="twitter:description" content="AI-native full-stack engineer based in Helsinki. I build products end-to-end — architecture, backend, UI, and deploy — with AI as a core part of my workflow." />
+    <meta name="twitter:image" content="https://robinkarlsson.fi/og.png" />
+    <meta name="twitter:image:alt" content="Robin Karlsson — AI-Native Full-Stack Engineer" />
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://robinkarlsson.fi/#person","name":"Robin Karlsson","jobTitle":"AI-Native Full-Stack Engineer","url":"https://robinkarlsson.fi/","description":"AI-native full-stack engineer based in Helsinki. I build products end-to-end — architecture, backend, UI, and deploy — with AI as a core part of my workflow.","affiliation":{"@type":"CollegeOrUniversity","name":"LUT University"},"sameAs":["https://www.linkedin.com/in/rj-karlsson/","https://github.com/RJKA99"]},{"@type":"WebSite","@id":"https://robinkarlsson.fi/#website","url":"https://robinkarlsson.fi/","name":"Robin Karlsson","inLanguage":"en","publisher":{"@id":"https://robinkarlsson.fi/#person"}}]}</script>
+
+    <!-- Apply the saved theme before first paint so the prerendered HTML shows the right colours. -->
+    <script>try{var t=localStorage.getItem('rk-theme');if(t==='light'||t==='bold')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<!--font-preload-->
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

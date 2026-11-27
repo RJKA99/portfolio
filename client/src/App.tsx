@@ -1,3 +1,4 @@
+import { LazyMotion, domAnimation } from 'framer-motion'
 import { ThemeProvider } from './context/ThemeContext'
 import Nav from './components/Nav'
 import Hero from './components/Hero'
@@ -41,7 +42,10 @@ function Portfolio() {
 export default function App() {
   return (
     <ThemeProvider>
-      <Portfolio />
+      {/* Components use the lighter m.* elements; domAnimation covers every animation on the page. */}
+      <LazyMotion features={domAnimation} strict>
+        <Portfolio />
+      </LazyMotion>
     </ThemeProvider>
   )
 }

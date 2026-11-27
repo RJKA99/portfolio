@@ -1,0 +1,22 @@
+# Robin Karlsson
+
+> AI-native full-stack engineer based in Helsinki, Finland. I build products end-to-end — architecture, backend, UI, and deploy — with AI as a core part of my workflow. M.Sc. student in Software Product Management and Business at LUT University.
+
+## Site
+
+- [Portfolio](https://robinkarlsson.fi/): about, selected work, stack, how I work, and contact
+- [CV (PDF)](https://robinkarlsson.fi/Robin_Karlsson_CV.pdf)
+
+## Selected work
+
+- Industrial Service Portal: Honk Industries' ERP and field-maintenance app, built and run by me as the sole developer (React, TypeScript, Node.js, MongoDB, AWS, Docker)
+- [Azure Doc Assistant](https://github.com/RJKA99/azure-doc-assistant): RAG document Q&A on Azure, provisioned end to end with Terraform
+- [NextUp](https://nextup.robinkarlsson.fi): task manager where AI agents schedule tasks through an MCP server and get scored on their estimates
+- [Pharmacy Finder](https://pharmacy-finder.robinkarlsson.fi): nearest pharmacies in Finland with walking directions, server-side proxying and provider fallback
+- Contact-form triage (n8n): n8n and Claude automation that sorts contact-form messages, with a prompt-injection risk check
+- [Fitness Tracker](https://fitness-tracker-roan-theta-21.vercel.app): workout and food tracking with voice logging, photo calorie estimation and barcode scanning
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/rj-karlsson/)
+- [GitHub](https://github.com/RJKA99)

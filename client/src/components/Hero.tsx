@@ -1,4 +1,5 @@
-import { motion } from 'framer-motion'
+import { Fragment } from 'react'
+import { m } from 'framer-motion'
 import { ArrowDown, Download } from 'lucide-react'
 import type { Variants } from 'framer-motion'
 
@@ -52,7 +53,7 @@ export default function Hero() {
       }} />
 
       {/* Label pinned top-left */}
-      <motion.p
+      <m.p
         variants={fadeUp(0.1)}
         initial="hidden"
         animate="show"
@@ -69,27 +70,30 @@ export default function Hero() {
         }}
       >
         AI-Native Full-Stack Engineer · Finland
-      </motion.p>
+      </m.p>
 
-      {/* Name — stacked at bottom */}
-      <motion.div
+      {/* Name — stacked at bottom. One h1; each word is a block span. */}
+      <m.h1
         variants={container}
         initial="hidden"
         animate="show"
         style={{ marginBottom: 'clamp(2rem, 4vw, 3rem)' }}
       >
-        {WORDS.map((w) => (
-          <div key={w} style={{ overflow: 'hidden', lineHeight: 0.88 }}>
-            <motion.h1
-              variants={word}
-              className="hero-name"
-              style={{ color: 'var(--text)', transition: 'color 0.4s ease, font-size 0.4s ease, font-family 0.4s ease, font-weight 0.4s ease, letter-spacing 0.4s ease, text-transform 0.4s ease' }}
-            >
-              {w}
-            </motion.h1>
-          </div>
+        {WORDS.map((w, i) => (
+          <Fragment key={w}>
+            {i > 0 ? ' ' : null}
+            <span style={{ display: 'block', overflow: 'hidden', lineHeight: 0.88 }}>
+              <m.span
+                variants={word}
+                className="hero-name"
+                style={{ display: 'block', color: 'var(--text)', transition: 'color 0.4s ease, font-size 0.4s ease, font-family 0.4s ease, font-weight 0.4s ease, letter-spacing 0.4s ease, text-transform 0.4s ease' }}
+              >
+                {w}
+              </m.span>
+            </span>
+          </Fragment>
         ))}
-      </motion.div>
+      </m.h1>
 
       {/* Bottom row: tagline left, buttons right */}
       <div style={{
@@ -99,7 +103,7 @@ export default function Hero() {
         gap: '2rem',
         flexWrap: 'wrap',
       }}>
-        <motion.p
+        <m.p
           variants={fadeUp(0.7)}
           initial="hidden"
           animate="show"
@@ -112,9 +116,9 @@ export default function Hero() {
           }}
         >
           I build full-stack products end-to-end — architecture, backend, UI, deploy — with AI as a core part of how I ship. M.Sc. Student in Software Product Management and Business at LUT University.
-        </motion.p>
+        </m.p>
 
-        <motion.div
+        <m.div
           variants={fadeUp(0.9)}
           initial="hidden"
           animate="show"
@@ -190,11 +194,11 @@ export default function Hero() {
           >
             <Download size={13} /> CV
           </a>
-        </motion.div>
+        </m.div>
       </div>
 
       {/* Bottom divider */}
-      <motion.div
+      <m.div
         initial={{ scaleX: 0 }}
         animate={{ scaleX: 1 }}
         transition={{ duration: 1.4, delay: 0.3, ease: EASE }}

@@ -1,4 +1,4 @@
-import { motion, useInView } from 'framer-motion'
+import { m, useInView } from 'framer-motion'
 import { useRef } from 'react'
 
 const topSkills = [
@@ -53,7 +53,7 @@ export default function Stack() {
         transition: 'border-color 0.4s ease',
       }}
     >
-      <motion.p
+      <m.p
         initial={{ opacity: 0 }}
         animate={inView ? { opacity: 1 } : {}}
         style={{
@@ -63,9 +63,9 @@ export default function Stack() {
         }}
       >
         03 / Stack
-      </motion.p>
+      </m.p>
 
-      <motion.h2
+      <m.h2
         className="section-head"
         initial={{ opacity: 0, y: 30 }}
         animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -73,10 +73,10 @@ export default function Stack() {
         style={{ marginBottom: 'clamp(2.5rem, 5vw, 4rem)' }}
       >
         Tools of the trade
-      </motion.h2>
+      </m.h2>
 
       {/* Top skills */}
-      <motion.p
+      <m.p
         initial={{ opacity: 0 }}
         animate={inView ? { opacity: 1 } : {}}
         transition={{ delay: 0.1 }}
@@ -87,7 +87,7 @@ export default function Stack() {
         }}
       >
         Core expertise
-      </motion.p>
+      </m.p>
 
       <div style={{
         display: 'grid',
@@ -96,7 +96,7 @@ export default function Stack() {
         marginBottom: 'clamp(2.5rem, 4vw, 3.5rem)',
       }}>
         {topSkills.map((s, i) => (
-          <motion.div
+          <m.div
             key={s.name}
             initial={{ opacity: 0, y: 16 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -122,7 +122,7 @@ export default function Stack() {
             }}>
               {s.desc}
             </p>
-          </motion.div>
+          </m.div>
         ))}
       </div>
 
@@ -134,7 +134,7 @@ export default function Stack() {
       }} />
 
       {/* Full stack list */}
-      <motion.p
+      <m.p
         initial={{ opacity: 0 }}
         animate={inView ? { opacity: 1 } : {}}
         transition={{ delay: 0.3 }}
@@ -145,7 +145,7 @@ export default function Stack() {
         }}
       >
         Full stack
-      </motion.p>
+      </m.p>
 
       <div style={{
         display: 'grid',
@@ -153,7 +153,7 @@ export default function Stack() {
         gap: '2rem',
       }}>
         {groups.map((g, gi) => (
-          <motion.div
+          <m.div
             key={g.label}
             initial={{ opacity: 0, y: 24 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -168,7 +168,7 @@ export default function Stack() {
             </p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem' }}>
               {g.items.map((item, ii) => (
-                <motion.div
+                <m.div
                   key={item}
                   initial={{ opacity: 0, x: -8 }}
                   animate={inView ? { opacity: 1, x: 0 } : {}}
@@ -188,10 +188,10 @@ export default function Stack() {
                   }}>
                     {item}
                   </span>
-                </motion.div>
+                </m.div>
               ))}
             </div>
-          </motion.div>
+          </m.div>
         ))}
       </div>
     </section>

@@ -1,4 +1,4 @@
-import { motion, AnimatePresence } from 'framer-motion'
+import { m, AnimatePresence } from 'framer-motion'
 import { useState, useEffect } from 'react'
 import { useTheme, type Theme } from '../context/ThemeContext'
 
@@ -45,7 +45,7 @@ export default function Nav() {
 
   return (
     <>
-    <motion.header
+    <m.header
       initial={{ y: -20, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
@@ -68,6 +68,9 @@ export default function Nav() {
       <button
         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         style={{
+          minWidth: '24px',
+          minHeight: '24px',
+          textAlign: 'left',
           fontFamily: 'var(--head-font)',
           fontWeight: 700,
           fontSize: '1rem',
@@ -131,12 +134,12 @@ export default function Nav() {
 
         </div>
       </nav>
-    </motion.header>
+    </m.header>
 
       {/* Theme hint toast — bottom right */}
       <AnimatePresence>
         {showHint && (
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 16, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 10, scale: 0.96 }}
@@ -190,7 +193,7 @@ export default function Nav() {
             >
               ×
             </button>
-          </motion.div>
+          </m.div>
         )}
       </AnimatePresence>
     </>

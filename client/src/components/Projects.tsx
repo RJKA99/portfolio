@@ -1,4 +1,4 @@
-import { motion, useInView, AnimatePresence } from 'framer-motion'
+import { m, useInView, AnimatePresence } from 'framer-motion'
 import { useRef, useState } from 'react'
 
 const projects = [
@@ -88,7 +88,7 @@ function ProjectCard({ project: p, index, inView }: {
   const [showWhy, setShowWhy] = useState(false)
 
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y: 20 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.7, delay: index * 0.15, ease: [0.22, 1, 0.36, 1] }}
@@ -221,7 +221,7 @@ function ProjectCard({ project: p, index, inView }: {
 
           <AnimatePresence>
             {showWhy && p.why && (
-              <motion.div
+              <m.div
                 initial={{ height: 0, opacity: 0 }}
                 animate={{ height: 'auto', opacity: 1 }}
                 exit={{ height: 0, opacity: 0 }}
@@ -251,7 +251,7 @@ function ProjectCard({ project: p, index, inView }: {
                     {p.why}
                   </p>
                 </div>
-              </motion.div>
+              </m.div>
             )}
           </AnimatePresence>
         </div>
@@ -277,7 +277,7 @@ function ProjectCard({ project: p, index, inView }: {
           ))}
         </div>
       </div>
-    </motion.div>
+    </m.div>
   )
 }
 
@@ -295,15 +295,15 @@ export default function Projects() {
         transition: 'border-color 0.4s ease',
       }}
     >
-      <motion.p
+      <m.p
         initial={{ opacity: 0 }}
         animate={inView ? { opacity: 1 } : {}}
         style={{ fontSize: '0.75rem', fontWeight: 500, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--accent)', marginBottom: '1rem', transition: 'color 0.4s ease' }}
       >
         02 / Work
-      </motion.p>
+      </m.p>
 
-      <motion.h2
+      <m.h2
         className="section-head"
         initial={{ opacity: 0, y: 30 }}
         animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -311,7 +311,7 @@ export default function Projects() {
         style={{ marginBottom: 'clamp(3rem, 6vw, 5rem)' }}
       >
         Selected work
-      </motion.h2>
+      </m.h2>
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: '1px', background: 'var(--border)', transition: 'background 0.4s ease' }}>
         {projects.map((p, i) => (

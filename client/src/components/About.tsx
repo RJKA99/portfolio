@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { useInView } from 'framer-motion'
 import { useRef } from 'react'
 
@@ -27,7 +27,7 @@ export default function About() {
 
         {/* Left — label + number */}
         <div>
-          <motion.p
+          <m.p
             initial={{ opacity: 0, x: -20 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.6 }}
@@ -42,8 +42,8 @@ export default function About() {
             }}
           >
             01 / About
-          </motion.p>
-          <motion.h2
+          </m.p>
+          <m.h2
             className="section-head"
             initial={{ opacity: 0, y: 30 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -54,12 +54,12 @@ export default function About() {
             Engineer.
             <br />
             Owner.
-          </motion.h2>
+          </m.h2>
         </div>
 
         {/* Right — text + tags */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem', paddingTop: '0.5rem' }}>
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 20 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.7, delay: 0.2 }}
@@ -71,10 +71,10 @@ export default function About() {
             <p style={{ fontSize: '1.05rem', lineHeight: 1.7, color: 'var(--text2)', transition: 'color 0.4s ease' }}>
               My edge is the combination: built-in empathy for users from a background in sales, and the technical depth to ship ambitious things alone. I've been using Claude Code as a core part of my workflow — not as a crutch, but as a multiplier.
             </p>
-          </motion.div>
+          </m.div>
 
           {/* Tags */}
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 16 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.35 }}
@@ -97,7 +97,7 @@ export default function About() {
                 {tag}
               </span>
             ))}
-          </motion.div>
+          </m.div>
         </div>
       </div>
     </section>

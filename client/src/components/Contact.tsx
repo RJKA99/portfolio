@@ -1,4 +1,4 @@
-import { motion, useInView } from 'framer-motion'
+import { m, useInView } from 'framer-motion'
 import { useRef, useState, useEffect } from 'react'
 import { Mail } from 'lucide-react'
 
@@ -100,7 +100,7 @@ export default function Contact() {
         transition: 'border-color 0.4s ease',
       }}
     >
-      <motion.p
+      <m.p
         initial={{ opacity: 0 }}
         animate={inView ? { opacity: 1 } : {}}
         style={{
@@ -110,9 +110,9 @@ export default function Contact() {
         }}
       >
         05 / Contact
-      </motion.p>
+      </m.p>
 
-      <motion.h2
+      <m.h2
         className="section-head"
         initial={{ opacity: 0, y: 30 }}
         animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -120,9 +120,9 @@ export default function Contact() {
         style={{ marginBottom: '1rem' }}
       >
         Let's talk
-      </motion.h2>
+      </m.h2>
 
-      <motion.p
+      <m.p
         initial={{ opacity: 0, y: 16 }}
         animate={inView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.7, delay: 0.15 }}
@@ -133,10 +133,10 @@ export default function Contact() {
         }}
       >
         Open to full-stack and AI engineering roles. If you're building something interesting, I want to hear about it.
-      </motion.p>
+      </m.p>
 
       {/* Social links — big and prominent */}
-      <motion.div
+      <m.div
         initial={{ opacity: 0, y: 20 }}
         animate={inView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.7, delay: 0.2 }}
@@ -149,7 +149,7 @@ export default function Contact() {
         }}
       >
         {socials.map((s, i) => (
-          <motion.a
+          <m.a
             key={s.id}
             href={s.url}
             target={s.id !== 'email' ? '_blank' : undefined}
@@ -201,12 +201,12 @@ export default function Contact() {
                 {s.handle}
               </p>
             </div>
-          </motion.a>
+          </m.a>
         ))}
-      </motion.div>
+      </m.div>
 
       {/* Divider */}
-      <motion.div
+      <m.div
         initial={{ scaleX: 0, originX: 0 }}
         animate={inView ? { scaleX: 1 } : {}}
         transition={{ duration: 0.8, delay: 0.4 }}
@@ -219,7 +219,7 @@ export default function Contact() {
 
       {/* Contact form */}
       {status === 'sent' ? (
-        <motion.div
+        <m.div
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           style={{
@@ -252,9 +252,9 @@ export default function Contact() {
           >
             {cooldown > 0 ? `Send another (${cooldown}s)` : 'Send another message'}
           </button>
-        </motion.div>
+        </m.div>
       ) : (
-        <motion.form
+        <m.form
           onSubmit={handleSubmit}
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -335,7 +335,7 @@ export default function Contact() {
           >
             {status === 'sending' ? 'Sending…' : 'Send message →'}
           </button>
-        </motion.form>
+        </m.form>
       )}
     </section>
   )

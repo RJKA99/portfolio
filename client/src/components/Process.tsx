@@ -1,4 +1,4 @@
-import { motion, useInView } from 'framer-motion'
+import { m, useInView } from 'framer-motion'
 import { useRef } from 'react'
 
 const steps = [
@@ -43,36 +43,36 @@ export default function Process() {
         transition: 'border-color 0.4s ease',
       }}
     >
-      <motion.p
+      <m.p
         initial={{ opacity: 0 }}
         animate={inView ? { opacity: 1 } : {}}
         style={{ fontSize: '0.75rem', fontWeight: 500, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--accent)', marginBottom: '1rem', transition: 'color 0.4s ease' }}
       >
         04 / How I work
-      </motion.p>
+      </m.p>
 
       <div className="two-col" style={{ marginBottom: 'clamp(3rem, 6vw, 5rem)' }}>
-        <motion.h2
+        <m.h2
           className="section-head"
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         >
           Idea → Production, no gap
-        </motion.h2>
-        <motion.p
+        </m.h2>
+        <m.p
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.7, delay: 0.15 }}
           style={{ fontSize: '1.05rem', lineHeight: 1.7, color: 'var(--text2)', paddingTop: '0.5rem', transition: 'color 0.4s ease' }}
         >
           I believe in owning the full loop, with no handoffs. The mental model I bring to every feature: from first prototype to production metric, I build and ship it myself — often with AI as a pair programmer.
-        </motion.p>
+        </m.p>
       </div>
 
       <div style={{ display: 'flex', flexDirection: 'column' }}>
         {steps.map((s, i) => (
-          <motion.div
+          <m.div
             key={s.num}
             initial={{ opacity: 0, x: -20 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}
@@ -98,12 +98,12 @@ export default function Process() {
                 {s.body}
               </p>
             </div>
-          </motion.div>
+          </m.div>
         ))}
       </div>
 
       {/* Claude Code callout */}
-      <motion.div
+      <m.div
         initial={{ opacity: 0, y: 20 }}
         animate={inView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.7, delay: 0.6 }}
@@ -141,7 +141,7 @@ export default function Process() {
             I use it for architecture exploration, refactoring, generating boilerplate, and code review — always with a critical eye on the output. The result is that I can move at a pace that would otherwise require a larger team, without sacrificing code quality or design intent.
           </p>
         </div>
-      </motion.div>
+      </m.div>
     </section>
   )
 }
